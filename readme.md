@@ -136,7 +136,7 @@ Projeto de jogo de terror com foco em imersão e narrativa ambiental.
 
 > Os projetos apresentados possuem código-fonte privado ou acesso restrito. Este perfil reúne informações técnicas e demonstrações das aplicações.
 
-## 04 — Praticas
+## 04 — Práticas
 
 | Software Engineering | Infrastructure & Quality |
 | :--- | :--- |
@@ -150,7 +150,7 @@ Projeto de jogo de terror com foco em imersão e narrativa ambiental.
 
 **Software Engineering**
 
-Graduação: December 2027.
+Graduação:12/2027.
 
 ---
 
