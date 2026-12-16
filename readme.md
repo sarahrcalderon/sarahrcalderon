@@ -5,17 +5,17 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarahrcalderon)
 
-`Software Engineering Student` · `BraSil` · `Open to opportunities`
+ · `BraSil` · 
 
 </div>
 
-## 01 — About me
+## 01 — Sobre
 
 Desenvolvedora, com experiência prática no desenvolvimento de sistemas web e desktop, desde a arquitetura e implementação até os testes e publicação.
 
 Desenvolvo projetos envolvendo comunicação em tempo real, segurança, infraestrutura, interfaces digitais e desenvolvimento de jogos.
 
-## 02 — Technical stack
+## 02 — Stack
 
 **Backend**
 
@@ -53,7 +53,7 @@ Desenvolvo projetos envolvendo comunicação em tempo real, segurança, infraest
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![Phaser](https://img.shields.io/badge/Phaser-6741A5?style=flat-square)
 
-## 03 — Selected projects
+## 03 — Projetos
 
 <table>
 <tr>
@@ -136,7 +136,7 @@ Projeto de jogo de terror com foco em imersão e narrativa ambiental.
 
 > Os projetos apresentados possuem código-fonte privado ou acesso restrito. Este perfil reúne informações técnicas e demonstrações das aplicações.
 
-## 04 — Engineering practices
+## 04 — Praticas
 
 | Software Engineering | Infrastructure & Quality |
 | :--- | :--- |
@@ -146,11 +146,11 @@ Projeto de jogo de terror com foco em imersão e narrativa ambiental.
 | Authentication & Authorization | Debugging |
 | UI/UX & Accessibility | AI-Assisted Development |
 
-## 05 — Education
+## 05 — Educação
 
 **Software Engineering**
 
-Expected graduation: December 2027.
+Graduação: December 2027.
 
 ---
 
@@ -158,7 +158,7 @@ Expected graduation: December 2027.
 
 **Sarah Calderon**
 
-Technical portfolio · Software Engineering
+Portfólio técnico · Software Engineering
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:4338ca&height=90&section=footer"/>
 
