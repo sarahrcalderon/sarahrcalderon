@@ -110,7 +110,7 @@ Modernização de uma plataforma institucional.
 
 **Stack:** Next.js, React, TypeScript e Tailwind CSS.
 
-[Visit website](https://www.videalab.com.br)
+[Visit website]()
 
 </td>
 <td width="50%" valign="top">
