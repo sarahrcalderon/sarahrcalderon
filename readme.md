@@ -146,11 +146,7 @@ Projeto de jogo de terror com foco em imersão e narrativa ambiental.
 | Authentication & Authorization | Debugging |
 | UI/UX & Accessibility | AI-Assisted Development |
 
-## 05 — Educação
 
-**Software Engineering**
-
-Graduação:12/2027.
 
 ---
 
